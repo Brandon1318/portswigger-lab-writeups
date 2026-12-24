@@ -17,12 +17,6 @@ analysis.
 - Server-Side Request Forgery (SSRF)
 - File Upload Vulnerabilities
 
-## Tools
-
-- Burp Suite
-- Browser Developer Tools
-- Python
-
 ## Disclaimer
 
 All activities are conducted in authorized laboratory
